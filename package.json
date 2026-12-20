@@ -1,0 +1,11 @@
+{
+  "name": "img-size",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node CLI: batch image dimensions and oversized-image audit (PNG/JPEG/GIF/WebP/BMP header parsing, no pixel decoding), Markdown/JSON output",
+  "license": "MIT",
+  "bin": { "img-size": "bin/img-size.js" },
+  "main": "lib/image.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["image", "dimensions", "audit", "cli", "png", "jpeg", "webp", "markdown"]
+}
